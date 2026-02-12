@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langchain
+langchain-google-genai
+langchain-pinecone
+pinecone-client
+redis
+langchain-redis
+python-dotenv
+langchain-postgres
+psycopg2-binary
+rank_bm25
+sentence-transformers

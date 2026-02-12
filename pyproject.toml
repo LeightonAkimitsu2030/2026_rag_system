@@ -1,0 +1,23 @@
+[project]
+name = "rag-multi-system"
+version = "0.1.0"
+description = "Multi-system RAG application"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "langchain",
+    "langchain-google-genai",
+    "langchain-pinecone",
+    "pinecone-client",
+    "redis",
+    "langchain-redis",
+    "python-dotenv",
+    "langchain-postgres",
+    "psycopg2-binary",
+    "rank_bm25",
+    "sentence-transformers",
+]
+
+[tool.uv]
+managed = true
